@@ -1,0 +1,1 @@
+console.log('this is some js code and it is first commit')
